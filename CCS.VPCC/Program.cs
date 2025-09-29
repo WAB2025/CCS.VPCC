@@ -1,3 +1,3 @@
 ﻿// See https://aka.ms/new-console-template for more information
 Console.WriteLine("Hello, World!");
-Console.WriteLine("WAB is figureing this out");
+Console.WriteLine("WAB is getting this figured out"
